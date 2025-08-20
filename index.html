@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cricket Scoreboard</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scoreboard">
+    <h1>Cricket Scoreboard</h1>
+
+    <div id="team-score">Score: 0/0</div>
+    <div id="overs">Overs: 0.0</div>
+
+    <div class="players">
+      <p id="hardik" class="striker">hardik: 0*</p>
+      <p id="sky">sky: 0</p>
+    </div>
+
+    <div class="buttons">
+      <h3>Runs</h3>
+      <div class="button-row">
+        <button onclick="addRun(1)">1</button>
+        <button onclick="addRun(2)">2</button>
+        <button onclick="addRun(3)">3</button>
+        <button onclick="addRun(4)">4</button>
+        <button onclick="addRun(6)">6</button>
+      </div>
+
+      <h3>Extras</h3>
+      <div class="button-row">
+        <button onclick="extra('wide')">Wide</button>
+        <button onclick="extra('noball')">No Ball</button>
+        <button onclick="extra('freehit')">Free Hit</button>
+        <button onclick="extra('bye')">Bye</button>
+        <button onclick="extra('legbye')">Leg Bye</button>
+      </div>
+
+      <h3>Wickets</h3>
+      <div class="button-row">
+        <button onclick="wicket()">Wicket</button>
+        <button onclick="wicket()">LBW</button>
+      </div>
+
+      <h3>Other</h3>
+      <div class="button-row">
+        <button onclick="switchStriker()">Switch Striker</button>
+        <button onclick="resetGame()">Reset</button>
+      </div>
+    </div> <!-- close buttons -->
+  </div> <!-- close scoreboard -->
+
+  <!-- IMPORTANT: script should be loaded at the end -->
+  <script src="script.js"></script>
+</body>
+</html>

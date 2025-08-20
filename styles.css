@@ -1,0 +1,125 @@
+/* General Page Styling */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: #fff;
+}
+
+/* Scoreboard Container */
+.scoreboard {
+  margin: 50px auto;
+  padding: 25px;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.08); /* glassmorphism effect */
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease-in-out;
+}
+
+.scoreboard:hover {
+  transform: scale(1.02);
+}
+
+/* Heading */
+h1 {
+  color: #00e676;
+  margin-bottom: 20px;
+  font-size: 30px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 0 0 8px rgba(0, 230, 118, 0.7);
+}
+
+/* Team Score & Overs */
+#team-score, #overs {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 10px 0;
+  color: #fff;
+  text-shadow: 0 0 6px rgba(255, 255, 255, 0.6);
+}
+
+/* Player Scores */
+.players {
+  margin: 25px 0;
+}
+
+.players p {
+  font-size: 18px;
+  margin: 10px 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  transition: background 0.3s ease;
+}
+
+.players p:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.striker {
+  font-weight: bold;
+  color: #ff5252;
+  background: rgba(255, 82, 82, 0.15) !important;
+  border-left: 5px solid #ff5252;
+}
+
+/* Button Section */
+.buttons {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Each Row of Buttons */
+.button-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 12px;
+  width: 100%;
+  max-width: 400px;
+  justify-content: center;
+}
+
+/* Buttons Styling */
+button {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: all 0.25s ease-in-out;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #ff512f, #dd2476);
+  transform: translateY(-3px) scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .scoreboard {
+    width: 90%;
+    padding: 20px;
+  }
+
+  button {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+}
